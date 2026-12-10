@@ -1,0 +1,13 @@
+# Never commit reference photos or example videos of real people.
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.mp4
+*.mov
+*.webm
+_frames/
+.DS_Store
+
+# Exception: the two fictional-character demo clips in demo/ only.
+!demo/*.mp4
